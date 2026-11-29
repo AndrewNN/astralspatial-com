@@ -2,5 +2,32 @@
   "sheet_id": "18dcFiJUc61om5IrOpxFTuOtygmNHeX2M0AyTKjyJxO4",
   "pages": {
     "index": "index"
-  }
+  },
+  "css": "style.css",
+  "contrast_pairs": [
+    {
+      "fg": "--fg-body",
+      "bg": "--ground",
+      "min": 4.5,
+      "label": "body text on the ground"
+    },
+    {
+      "fg": "--fg-primary",
+      "bg": "--ground",
+      "min": 4.5,
+      "label": "primary text on the ground"
+    },
+    {
+      "fg": "--fg-muted",
+      "bg": "--ground",
+      "min": 4.5,
+      "label": "muted text on the ground"
+    },
+    {
+      "fg": "--fg-body",
+      "bg": "--band",
+      "min": 4.5,
+      "label": "body text on a band"
+    }
+  ]
 }
